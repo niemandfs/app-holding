@@ -43,7 +43,7 @@ const html = `<!doctype html>
   <main>
     <p class="label">$ status app {{ENV}} </p>
     <h1>Coming soon.</h1>
-    <p>This page is not ready yet. Check back soon.</p>
+    <p>Coming soon to be released.</p>
     <p><a href="https://novanfs.my.id">Back to novanfs.my.id</a></p>
   </main>
 </body>
